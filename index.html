@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Изтриване на акаунт — Моите Аптеки</title>
+<meta name="description" content="Как да изтриете акаунта си в MoiteApteki и какво се случва с личните ви данни. GDPR-compliant процес.">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;line-height:1.6;color:#1a1a1a;max-width:800px;margin:0 auto;padding:32px 24px;background:#fff}
+h1{font-size:32px;margin:24px 0 16px;color:#003d82}
+h2{font-size:22px;margin:32px 0 12px;color:#003d82;border-bottom:1px solid #e5e7eb;padding-bottom:6px}
+p,ul,ol{margin-bottom:14px}
+ul,ol{padding-left:24px}
+li{margin-bottom:8px}
+a{color:#00a651;text-decoration:underline}
+code{background:#f3f4f6;padding:2px 6px;border-radius:4px;font-size:0.9em}
+strong{color:#003d82}
+.lang{text-align:right;margin-bottom:8px;font-size:14px;color:#666}
+.lang a{margin-left:12px;color:#003d82}
+hr{border:none;border-top:2px solid #e5e7eb;margin:40px 0}
+</style>
+</head>
+<body>
+<div class="lang">Език: <a href="#bg">Български</a> <a href="#en">English</a></div>
+
+<section id="bg">
+<h1>Изтриване на акаунт и лични данни</h1>
+<p><strong>MoiteApteki.bg</strong> · Администратор: <strong>"ПРОСАПИЪНС" ЕООД</strong></p>
+<p>Тази страница обяснява как да изтриете акаунта си в приложението Моите Аптеки (Android: <code>bg.moiteapteki.app</code>) и какво се случва с личните ви данни. Можете да поискате изтриване по два начина — директно от приложението или чрез email.</p>
+
+<h2>Метод 1 · Директно от приложението (препоръчван)</h2>
+<ol>
+<li>Отворете приложението <strong>Моите Аптеки</strong></li>
+<li>Преминете в раздел <strong>Профил</strong> (долна навигация)</li>
+<li>Влезте в акаунта си с email и парола, ако вече не сте</li>
+<li>Преминете в <strong>Настройки</strong> → секция <strong>"Изтриване на акаунт"</strong></li>
+<li>Натиснете <strong>"Изтрий акаунта ми завинаги"</strong> и потвърдете с парола</li>
+<li>Изтриването е незабавно — акаунтът и данните ви са премахнати от нашите системи.</li>
+</ol>
+
+<h2>Метод 2 · Email (ако нямате достъп до приложението)</h2>
+<p>Изпратете email от адреса на акаунта си до <a href="mailto:privacy@moiteapteki.bg">privacy@moiteapteki.bg</a> със subject "Заявка за изтриване на акаунт". Достатъчно е да напишете "Моля изтрийте моя акаунт и всички свързани данни".</p>
+<p>Ще обработим заявката в рамките на <strong>72 часа</strong> в работни дни. Ще получите потвърждение когато изтриването приключи.</p>
+
+<h2>Какви данни се изтриват</h2>
+<p>При изтриване на акаунта <strong>незабавно</strong> премахваме от нашите сървъри:</p>
+<ul>
+<li><strong>Акаунт и автентикация</strong> — email, парола (вече криптирана), дата на регистрация</li>
+<li><strong>Профилни данни</strong> — настройки на приложението, любими аптеки, предпочитани филтри</li>
+<li><strong>Push известия</strong> — FCM токен и device идентификатор</li>
+<li><strong>История на търсенията</strong> (ако сте включили cloud sync) — лекарства, сканирани рецепти, снимки</li>
+<li><strong>Известия за лекарства</strong> — активни заявки за наличност</li>
+<li><strong>Referral данни</strong> — кода ви, броя на поканените, активирани бонуси</li>
+</ul>
+
+<h2>Какви данни се запазват и за колко</h2>
+<p>Някои данни се запазват за ограничен период по <strong>законови или счетоводни</strong> изисквания:</p>
+<ul>
+<li><strong>Stripe плащания</strong> — ако сте активирали Premium, Stripe пази payment записи 10 години (счетоводно изискване в ЕС). Ние НЕ виждаме номер на карта.</li>
+<li><strong>Технически логове</strong> (IP адрес, timestamp) — до <strong>30 дни</strong> след изтриването, за анти-злоупотреба.</li>
+<li><strong>Email за уведомление за изтриване</strong> — до <strong>90 дни</strong> в transactional email системата.</li>
+</ul>
+
+<h2>Изтриване без премахване на акаунта (частично)</h2>
+<p>Ако искате да изтриете само част от данните си — например цялата история на търсенията, без да затваряте акаунта — направете го директно от приложението:</p>
+<ul>
+<li><strong>История</strong> — Профил → История → "Изчисти цялата история"</li>
+<li><strong>Любими аптеки</strong> — отворете аптеката → натиснете сърцето да я премахнете</li>
+<li><strong>Push известия</strong> — Настройки → Известия → изключете "Push известия"</li>
+<li><strong>Cloud sync</strong> — Настройки → Поверителност → изключете "Синхронизирай в облака"</li>
+</ul>
+
+<h2>Имате въпрос?</h2>
+<p>Пишете ни на <a href="mailto:privacy@moiteapteki.bg">privacy@moiteapteki.bg</a>. Връщаме отговор в рамките на 72 часа в работни дни.</p>
+</section>
+
+<hr>
+
+<section id="en">
+<h1>Delete Your Account and Personal Data</h1>
+<p><strong>MoiteApteki.bg</strong> · Data controller: <strong>ProSapience Ltd.</strong> (ПРОСАПИЪНС ЕООД)</p>
+<p>This page explains how to delete your account in the MoiteApteki app (Android: <code>bg.moiteapteki.app</code>) and what happens to your personal data.</p>
+
+<h2>Method 1 · From the app (recommended)</h2>
+<ol>
+<li>Open the <strong>MoiteApteki</strong> app</li>
+<li>Go to <strong>Profile</strong> (bottom navigation)</li>
+<li>Sign in with email and password</li>
+<li>Go to <strong>Settings</strong> → <strong>"Delete account"</strong></li>
+<li>Tap <strong>"Permanently delete my account"</strong> and confirm</li>
+<li>Deletion is immediate.</li>
+</ol>
+
+<h2>Method 2 · Email</h2>
+<p>Send email from your account address to <a href="mailto:privacy@moiteapteki.bg">privacy@moiteapteki.bg</a> with subject "Account deletion request". We process within <strong>72 hours</strong> on business days.</p>
+
+<h2>What gets deleted</h2>
+<ul>
+<li>Account, authentication, email, password</li>
+<li>Profile data, favorite pharmacies, settings</li>
+<li>Push notifications token + device identifier</li>
+<li>Search history (if cloud sync enabled)</li>
+<li>Medicine alerts</li>
+<li>Referral data</li>
+</ul>
+
+<h2>What is kept and for how long</h2>
+<ul>
+<li><strong>Stripe payments</strong> — 10 years (EU accounting requirement). We don't see card numbers.</li>
+<li><strong>Technical logs</strong> (IP, timestamp) — up to <strong>30 days</strong> for anti-abuse.</li>
+<li><strong>Deletion confirmation email</strong> — up to <strong>90 days</strong> in our email service.</li>
+</ul>
+
+<h2>Partial deletion (without closing account)</h2>
+<ul>
+<li><strong>History</strong> — Profile → History → "Clear all history"</li>
+<li><strong>Favorites</strong> — tap heart on pharmacy to remove</li>
+<li><strong>Push notifications</strong> — Settings → Notifications → toggle off</li>
+<li><strong>Cloud sync</strong> — Settings → Privacy → toggle off (data deleted immediately)</li>
+</ul>
+
+<h2>Questions?</h2>
+<p>Email <a href="mailto:privacy@moiteapteki.bg">privacy@moiteapteki.bg</a>. We respond within 72 hours on business days.</p>
+</section>
+</body>
+</html>
